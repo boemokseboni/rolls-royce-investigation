@@ -1,0 +1,155 @@
+﻿dataset,column,excel_label,unit,description
+rolls_royce_annual_2003_2025,year,Year,,Calendar year (BMW volumes) / financial year ending 31 December (accounts).
+rolls_royce_annual_2003_2025,bmw_deliveries,Deliveries,cars,Rolls-Royce cars delivered to customers worldwide (BMW Group reports; latest report preferred). Includes US/Canada dealer loaner and demonstrator cars.
+rolls_royce_annual_2003_2025,bmw_production,Production,cars,Rolls-Royce cars built at Goodwood (BMW Group reports).
+rolls_royce_annual_2003_2025,deliveries_phantom,Deliveries: Phantom,cars,Phantom deliveries from BMW's model tables.
+rolls_royce_annual_2003_2025,deliveries_ghost,Deliveries: Ghost,cars,Ghost deliveries from BMW's model tables.
+rolls_royce_annual_2003_2025,deliveries_wraith_dawn,Deliveries: Wraith / Dawn,cars,Wraith / Dawn deliveries from BMW's model tables.
+rolls_royce_annual_2003_2025,deliveries_cullinan,Deliveries: Cullinan,cars,Cullinan deliveries from BMW's model tables.
+rolls_royce_annual_2003_2025,deliveries_spectre,Deliveries: Spectre,cars,Spectre deliveries from BMW's model tables.
+rolls_royce_annual_2003_2025,model_figures_basis,Model figures note,,"2003–2007: Phantom set equal to brand deliveries (only model on sale). 2015–2017: model split exists only on BMW's original basis, so models do not add up to revised brand deliveries."
+rolls_royce_annual_2003_2025,revenue_gbp000,Revenue (£000),GBP thousand,Rolls-Royce Motor Cars Ltd profit and loss account. Total revenue (turnover).
+rolls_royce_annual_2003_2025,cost_of_sales_gbp000,Cost of sales (£000),GBP thousand,Rolls-Royce Motor Cars Ltd profit and loss account. Cost of sales (negative).
+rolls_royce_annual_2003_2025,gross_profit_gbp000,Gross profit (£000),GBP thousand,Rolls-Royce Motor Cars Ltd profit and loss account. Revenue plus cost of sales.
+rolls_royce_annual_2003_2025,other_operating_income_gbp000,Other operating income (£000),GBP thousand,Rolls-Royce Motor Cars Ltd profit and loss account. Includes the brand royalty from 2018.
+rolls_royce_annual_2003_2025,administrative_expenses_gbp000,Administrative expenses (£000),GBP thousand,Rolls-Royce Motor Cars Ltd profit and loss account. Negative.
+rolls_royce_annual_2003_2025,other_operating_expenses_gbp000,Other operating expenses (£000),GBP thousand,Rolls-Royce Motor Cars Ltd profit and loss account. Negative.
+rolls_royce_annual_2003_2025,operating_profit_gbp000,Operating profit (£000),GBP thousand,Rolls-Royce Motor Cars Ltd profit and loss account.
+rolls_royce_annual_2003_2025,net_finance_gbp000,Net finance (£000),GBP thousand,Rolls-Royce Motor Cars Ltd profit and loss account. Net interest / finance income and costs.
+rolls_royce_annual_2003_2025,profit_before_tax_gbp000,Profit before tax (£000),GBP thousand,Rolls-Royce Motor Cars Ltd profit and loss account.
+rolls_royce_annual_2003_2025,tax_gbp000,Tax (£000),GBP thousand,Rolls-Royce Motor Cars Ltd profit and loss account. Tax charge (negative) or credit.
+rolls_royce_annual_2003_2025,profit_for_year_gbp000,Profit for the year (£000),GBP thousand,Rolls-Royce Motor Cars Ltd profit and loss account.
+rolls_royce_annual_2003_2025,accounting_basis,Accounting basis,,UK GAAP up to 2004; IFRS from 2005 (2005 as restated in the 2006 accounts).
+rolls_royce_annual_2003_2025,vehicle_revenue_gbp000,Vehicle revenue (£000),GBP thousand,Revenue from cars sold to the BMW group sales company. 2003–2017: total revenue; 2018 on: the published vehicle figure.
+rolls_royce_annual_2003_2025,commission_revenue_gbp000,Commission revenue (£000),GBP thousand,Commission for services to other group companies; disclosed from 2018.
+rolls_royce_annual_2003_2025,vehicle_revenue_basis,Vehicle revenue basis,,How vehicle revenue was obtained for the year.
+rolls_royce_annual_2003_2025,revenue_per_car_produced_gbp,Revenue per car produced (£),GBP,"Vehicle revenue ÷ production (formula in the workbook). Revenue is a factory transfer price, recognised when cars leave Goodwood."
+rolls_royce_annual_2003_2025,revenue_per_car_delivered_gbp,Revenue per car delivered (£),GBP,Vehicle revenue ÷ deliveries (formula in the workbook).
+rolls_royce_annual_2003_2025,brand_royalty_gbp000,Brand royalty (£000),GBP thousand,Royalty from the principal Rolls-Royce sales company under the trademark licence (in other operating income); from 2018.
+rolls_royce_annual_2003_2025,cost_of_inventories_expensed_gbp000,Cost of inventories expensed (£000),GBP thousand,Cost of inventories recognised as an expense; disclosed from 2016.
+rolls_royce_annual_2003_2025,sales_to_bmw_group_gbp000,Sales to BMW group (£000),GBP thousand,Related-party sales of goods and services; from 2018 defined as sales within the BMW Group including the royalty.
+rolls_royce_annual_2003_2025,purchases_from_bmw_group_gbp000,Purchases from BMW group (£000),GBP thousand,Related-party purchases of goods and services.
+rolls_royce_annual_2003_2025,avg_employees_production,Avg employees: production,employees,Average number of production (assembly) employees.
+rolls_royce_annual_2003_2025,avg_employees_indirect_admin,Avg employees: indirect and admin,employees,Average number of indirect production and administration employees.
+rolls_royce_annual_2003_2025,wages_salaries_gbp000,Wages and salaries (£000),GBP thousand,
+rolls_royce_annual_2003_2025,social_security_gbp000,Social security costs (£000),GBP thousand,
+rolls_royce_annual_2003_2025,capex_property_plant_gbp000,"Capex: property, plant (£000)",GBP thousand,"Cash paid for property, plant and equipment (cash-flow statement), shown positive."
+rolls_royce_annual_2003_2025,capex_intangibles_gbp000,Capex: intangibles (£000),GBP thousand,"Cash paid for intangible assets, shown positive; nil and not printed in 2017."
+rolls_royce_annual_2003_2025,dividends_paid_gbp000,Dividends paid (£000),GBP thousand,"Dividends paid to the parent, shown positive."
+rolls_royce_annual_2003_2025,capital_commitments_gbp000,Capital commitments (£000),GBP thousand,Contracted capital spending not yet provided for.
+rolls_royce_annual_2003_2025,pbt_change_per_1pp_sterling_gbp000,PBT sensitivity to 1pp stronger pound (£000),GBP thousand,"Change in profit before tax for a one-percentage-point stronger pound, as disclosed."
+rolls_royce_annual_2003_2025,avg_employees_total,Avg employees: total,employees,Production plus indirect and admin.
+rolls_royce_source_values,source,Source,,"BMW Group report, or Rolls-Royce Motor Cars Ltd accounts (Companies House)."
+rolls_royce_source_values,document,Document,,File name of the report or accounts.
+rolls_royce_source_values,report_year,Report year,,Year the document reports on.
+rolls_royce_source_values,page,Page,,PDF page(s) the value was read from.
+rolls_royce_source_values,metric,Metric,,What the value measures (see the annual dataset for definitions).
+rolls_royce_source_values,model,Model,,"Model, for BMW model-table values; blank for brand and company figures."
+rolls_royce_source_values,year,Year,,Year the value refers to (a report prints the current and prior years).
+rolls_royce_source_values,value,Value,,The value as printed (see unit).
+rolls_royce_source_values,unit,Unit,,"cars, GBP thousand or employees."
+rolls_royce_source_values,is_preferred,Preferred,,TRUE for the value used in the annual dataset (from the latest document printing that year).
+rolls_royce_source_values,is_derived,Derived,,TRUE where the value was calculated rather than printed (see note).
+rolls_royce_source_values,note,Note,,"Basis, correction or review note."
+us_list_prices_by_trim,model,Model,,
+us_list_prices_by_trim,model_year,Model year,,US model year.
+us_list_prices_by_trim,generation,Generation,,"Model generation, agreed from KBB text and the Goodwood accounts (notebook 03)."
+us_list_prices_by_trim,series,Series,,Series I or II within the generation.
+us_list_prices_by_trim,rr_name,Rolls-Royce name,,"Standardised name built from edition, model, body, wheelbase and series."
+us_list_prices_by_trim,body_style,Body style,,
+us_list_prices_by_trim,wheelbase,Wheelbase,,Standard or Extended.
+us_list_prices_by_trim,edition,Edition,,Standard or Black Badge.
+us_list_prices_by_trim,kbb_trim,KBB trim name,,Trim name as KBB lists it.
+us_list_prices_by_trim,list_price_usd,US list price ($),USD,Manufacturer's suggested retail price for the trim (original MSRP for past model years).
+us_list_prices_by_trim,price_basis,Price basis,,"Original MSRP (past model year), current MSRP, or no price published."
+us_list_prices_by_trim,is_base,Base trim,,TRUE for the trim used as the model year's base price.
+us_list_prices_by_trim,horsepower,Horsepower,hp,
+us_list_prices_by_trim,torque_lb_ft,Torque (lb-ft),lb-ft,
+us_list_prices_by_trim,zero_to_sixty_s,0–60 mph (s),seconds,
+us_list_prices_by_trim,top_speed_mph,Top speed (mph),mph,
+us_list_prices_by_trim,curb_weight_lb,Curb weight (lb),lb,
+us_list_prices_by_trim,engine,Engine,,
+us_list_prices_by_trim,drivetrain,Drivetrain,,
+us_list_prices_by_trim,seats,Seats,,
+us_list_prices_by_trim,epa_combined_mpg,EPA combined (mpg),mpg,
+us_list_prices_by_trim,is_electric,Electric,,
+us_list_prices_by_trim,battery_kwh,Battery (kWh),kWh,
+us_base_list_price,model,Model,,
+us_base_list_price,model_year,Model year,,
+us_base_list_price,generation,Generation,,
+us_base_list_price,series,Series,,
+us_base_list_price,rr_name,Rolls-Royce name,,
+us_base_list_price,kbb_trim,KBB trim name,,
+us_base_list_price,published_price_usd,Published price ($),USD,List price of the base trim as published; blank if none.
+us_base_list_price,base_price_usd,Base price ($),USD,Base list price; gaps filled by a straight line between neighbouring model years (see Imputed).
+us_base_list_price,imputed,Imputed,,TRUE where the base price was filled in (Phantom 2017 only).
+us_base_list_price,change_vs_prior_model_year,Change vs prior model year,fraction,Base price change on the previous model year (formula in the workbook).
+us_base_list_price,base_price_2025_usd,Base price in 2025 dollars ($),USD (2025),Base price × US CPI 2025 ÷ US CPI of the calendar year before the model year (FRED CPIAUCSL).
+us_base_list_price,note,Note,,Imputation and second-source checks.
+us_listings_summary_by_model,snapshot_date,Snapshot date,,Date the listings were saved from Kelley Blue Book.
+us_listings_summary_by_model,model,Model,,
+us_listings_summary_by_model,condition,Condition,,"New, Certified (pre-owned) or Used, as listed."
+us_listings_summary_by_model,cars,Cars,cars,Distinct cars listed.
+us_listings_summary_by_model,cars_with_price,Cars with a price,cars,Cars with an asking price.
+us_listings_summary_by_model,median_model_year,Median model year,,Blank for groups under three cars.
+us_listings_summary_by_model,median_mileage,Median mileage,miles,Blank for groups under three cars.
+us_listings_summary_by_model,median_days_on_site,Median days on site,days,Days since the listing appeared on KBB. Blank for groups under three cars.
+us_listings_summary_by_model,share_with_price_cut,Share with a price change,fraction,Share of cars whose asking price has changed since listing. Blank for groups under three cars.
+us_listings_summary_by_model,asking_price_p25,"Asking price, 25th percentile ($)",USD,Blank for groups under three cars.
+us_listings_summary_by_model,asking_price_median,"Asking price, median ($)",USD,Blank for groups under three cars.
+us_listings_summary_by_model,asking_price_p75,"Asking price, 75th percentile ($)",USD,Blank for groups under three cars.
+us_listings_summary_by_model,asking_price_mean,"Asking price, mean ($)",USD,Blank for groups under three cars.
+us_listings_summary_by_model,share_of_model,Share of model,fraction,Share of the model's listed cars in this condition.
+us_listings_summary_by_model_year,snapshot_date,Snapshot date,,Date the listings were saved from Kelley Blue Book.
+us_listings_summary_by_model_year,model,Model,,
+us_listings_summary_by_model_year,model_year,Model year,,
+us_listings_summary_by_model_year,condition,Condition,,
+us_listings_summary_by_model_year,cars,Cars,cars,Distinct cars listed.
+us_listings_summary_by_model_year,cars_with_price,Cars with a price,cars,Cars with an asking price.
+us_listings_summary_by_model_year,median_model_year,Median model year,,Blank for groups under three cars.
+us_listings_summary_by_model_year,median_mileage,Median mileage,miles,Blank for groups under three cars.
+us_listings_summary_by_model_year,median_days_on_site,Median days on site,days,Days since the listing appeared on KBB. Blank for groups under three cars.
+us_listings_summary_by_model_year,share_with_price_cut,Share with a price change,fraction,Share of cars whose asking price has changed since listing. Blank for groups under three cars.
+us_listings_summary_by_model_year,asking_price_p25,"Asking price, 25th percentile ($)",USD,Blank for groups under three cars.
+us_listings_summary_by_model_year,asking_price_median,"Asking price, median ($)",USD,Blank for groups under three cars.
+us_listings_summary_by_model_year,asking_price_p75,"Asking price, 75th percentile ($)",USD,Blank for groups under three cars.
+us_listings_summary_by_model_year,asking_price_mean,"Asking price, mean ($)",USD,Blank for groups under three cars.
+us_listings_summary_by_trim,snapshot_date,Snapshot date,,Date the listings were saved from Kelley Blue Book.
+us_listings_summary_by_trim,model,Model,,
+us_listings_summary_by_trim,trim,Trim,,"Cleaned trim: Base, Black Badge, Extended Wheelbase, Coupe, Drophead Coupe, or series (II, III) for classics."
+us_listings_summary_by_trim,condition,Condition,,
+us_listings_summary_by_trim,cars,Cars,cars,Distinct cars listed.
+us_listings_summary_by_trim,cars_with_price,Cars with a price,cars,Cars with an asking price.
+us_listings_summary_by_trim,median_model_year,Median model year,,Blank for groups under three cars.
+us_listings_summary_by_trim,median_mileage,Median mileage,miles,Blank for groups under three cars.
+us_listings_summary_by_trim,median_days_on_site,Median days on site,days,Days since the listing appeared on KBB. Blank for groups under three cars.
+us_listings_summary_by_trim,share_with_price_cut,Share with a price change,fraction,Share of cars whose asking price has changed since listing. Blank for groups under three cars.
+us_listings_summary_by_trim,asking_price_p25,"Asking price, 25th percentile ($)",USD,Blank for groups under three cars.
+us_listings_summary_by_trim,asking_price_median,"Asking price, median ($)",USD,Blank for groups under three cars.
+us_listings_summary_by_trim,asking_price_p75,"Asking price, 75th percentile ($)",USD,Blank for groups under three cars.
+us_listings_summary_by_trim,asking_price_mean,"Asking price, mean ($)",USD,Blank for groups under three cars.
+us_listings_summary_by_state,snapshot_date,Snapshot date,,Date the listings were saved from Kelley Blue Book.
+us_listings_summary_by_state,state,State,,Dealer's state.
+us_listings_summary_by_state,cars,Cars,cars,Distinct cars listed.
+us_listings_summary_by_state,cars_with_price,Cars with a price,cars,Cars with an asking price.
+us_listings_summary_by_state,median_model_year,Median model year,,Blank for groups under three cars.
+us_listings_summary_by_state,median_mileage,Median mileage,miles,Blank for groups under three cars.
+us_listings_summary_by_state,median_days_on_site,Median days on site,days,Days since the listing appeared on KBB. Blank for groups under three cars.
+us_listings_summary_by_state,share_with_price_cut,Share with a price change,fraction,Share of cars whose asking price has changed since listing. Blank for groups under three cars.
+us_listings_summary_by_state,asking_price_p25,"Asking price, 25th percentile ($)",USD,Blank for groups under three cars.
+us_listings_summary_by_state,asking_price_median,"Asking price, median ($)",USD,Blank for groups under three cars.
+us_listings_summary_by_state,asking_price_p75,"Asking price, 75th percentile ($)",USD,Blank for groups under three cars.
+us_listings_summary_by_state,asking_price_mean,"Asking price, mean ($)",USD,Blank for groups under three cars.
+us_listings_retained_value,snapshot_date,Snapshot date,,
+us_listings_retained_value,model,Model,,
+us_listings_retained_value,age_years,Age (years),years,2026 minus model year (−1 = a model-year 2027 car).
+us_listings_retained_value,cars,Cars,cars,Used and certified base-trim cars with an asking price.
+us_listings_retained_value,median_model_year,Median model year,,Blank for groups under three cars.
+us_listings_retained_value,median_mileage,Median mileage,miles,Blank for groups under three cars.
+us_listings_retained_value,median_asking_price,Median asking price ($),USD,Blank for groups under three cars.
+us_listings_retained_value,median_share_of_original_list,Median asking price ÷ original base list price,fraction,Asking price as a share of the model year's original US base list price. Options are not in the base price. Blank for groups under three cars.
+us_listings_colours,snapshot_date,Snapshot date,,
+us_listings_colours,model,Model,,
+us_listings_colours,exterior_colour,Exterior colour,,Cleaned colour name (notebook 04).
+us_listings_colours,cars,Cars,cars,
+us_listings_colours,share_of_model,Share of model,fraction,Share of the model's listed cars.

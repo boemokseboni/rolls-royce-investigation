@@ -1,0 +1,24 @@
+year,vehicle_revenue,method,deliveries,production,rev_per_car_produced_gbp,rev_per_car_delivered_gbp
+2003,92416.0,total revenue (no commission stream),300,502,184096.0,308053.0
+2004,134786.0,total revenue (no commission stream),792,875,154041.0,170184.0
+2005,106888.0,total revenue (no commission stream),796,692,154462.0,134281.0
+2006,118807.0,total revenue (no commission stream),805,847,140268.0,147586.0
+2007,145989.0,total revenue (no commission stream),1010,1029,141875.0,144544.0
+2008,213663.0,total revenue (no commission stream),1212,1417,150785.0,176290.0
+2009,158754.0,total revenue (incl. small undisclosed commission),1002,918,172935.0,158437.0
+2010,320387.0,total revenue (incl. small undisclosed commission),2711,3221,99468.0,118180.0
+2011,368674.0,total revenue (incl. small undisclosed commission),3538,3725,98973.0,104204.0
+2012,333215.0,total revenue (incl. small undisclosed commission),3575,3279,101621.0,93207.0
+2013,376863.0,total revenue (incl. small undisclosed commission),3630,3354,112362.0,103819.0
+2014,446295.0,total revenue (incl. small undisclosed commission),4063,4495,99287.0,109844.0
+2015,353487.0,total revenue (incl. small undisclosed commission),3758,3848,91863.0,94063.0
+2016,448566.0,total revenue (incl. small undisclosed commission),4037,4179,107338.0,111114.0
+2017,422489.0,total revenue (incl. small undisclosed commission),3438,3308,127717.0,122888.0
+2018,586791.0,published split,4194,4353,134802.0,139912.0
+2019,733690.0,published split,5100,5455,134499.0,143861.0
+2020,546992.0,published split,3756,3776,144860.0,145632.0
+2021,763365.0,published split,5586,5912,129121.0,136657.0
+2022,881104.0,published split,6021,6239,141225.0,146338.0
+2023,976855.0,published split,6032,6179,158093.0,161945.0
+2024,971774.0,published split,5712,5924,164040.0,170129.0
+2025,907332.0,published split,5664,5385,168492.0,160193.0

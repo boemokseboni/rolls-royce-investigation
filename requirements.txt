@@ -1,0 +1,12 @@
+# Python 3.11+
+pandas>=2.2
+numpy>=1.26
+requests>=2.31
+beautifulsoup4>=4.12
+pdfplumber>=0.11
+pymupdf>=1.24
+pytesseract>=0.3.10    # also needs the Tesseract OCR program installed
+pillow>=10.0
+openpyxl>=3.1
+matplotlib>=3.8
+jupyter

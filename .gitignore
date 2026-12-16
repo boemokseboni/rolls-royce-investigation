@@ -1,0 +1,27 @@
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+
+# Secrets (Companies House API key lives in an environment variable)
+.env
+*.env
+
+# Windows
+desktop.ini
+Thumbs.db
+
+# Raw sources that must never be published
+# BMW Group reports: copyrighted, download them from bmwgroup.com
+data/raw/bmw/
+# Kelley Blue Book pages: terms forbid redistribution, and saved pages hold the visitor's location
+data/raw/kbb/
+*PRIVATE*
+
+# Intermediate files: ignored by default, then the public-source ones are let back in
+data/interim/*
+!data/interim/README.md
+!data/interim/rrmc_*.csv
+!data/interim/rr_bmw_all_vintages.csv
+!data/interim/rr_bmw_archive_model_detail.csv
+!data/interim/rr_bmw_final.csv
+!data/interim/econ_annual_fred.csv

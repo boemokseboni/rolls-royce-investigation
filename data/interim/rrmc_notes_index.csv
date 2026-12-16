@@ -1,0 +1,695 @@
+year,page,note,heading
+1998,8,1,Auditors’ remuneration and directors’ remuneration
+1998,8,2,Intangible fixed asset
+1998,8,3,Debtors - amounts falling due within one year
+1998,8,4,Creditors - amounts falling due within one year
+1998,8,6,Ultimate parent company
+1999,8,1,Auditors’ remuneration and directors’ remuneration
+1999,8,2,Interest receivable
+1999,8,3,Intangible fixed asset
+1999,8,4,Debtors - amounts falling due within one year
+1999,8,5,Creditors - amounts falling due within one year
+1999,8,6,Share capital
+1999,9,7,Reconciliation of movements in shareholders’ funds
+1999,9,8,Ultimate parent company
+2000,8,1,Auditors’ remuneration and directors’ remuneration
+2000,8,2,Netinterest receivable
+2000,8,3,Fixed assets
+2000,8,4,Debtors amounts falling due within one year
+2000,8,5,Creditors amounts falling due within one year
+2000,8,6,Share capital
+2000,9,7,Reconciliation of movements in shareholders’ funds
+2000,9,8,Ultimate parent company
+2001,9,1,Operating loss
+2001,9,2,Directors’ remuneration
+2001,9,3,Net interest (payable)/receivable
+2001,9,4,Intangible fixed assets
+2001,10,5,Tangible fixed assets
+2001,10,6,Debtors - amounts falling due within one year
+2001,10,7,Creditors - amounts falling due within one year
+2001,10,8,Share capital
+2001,11,9,Reconciliation of movements in shareholders’ funds
+2001,11,10,Commitments
+2001,11,11,Ultimate parent company
+2002,1,1,HNN)
+2002,9,1,Operating loss
+2002,9,2,Staff numbers and costs
+2002,10,4,Net interest payable
+2002,10,5,Taxation on profit on ordinary activities
+2002,10,6,Pensions
+2002,11,6,Pensions (cont’d)
+2002,11,7,Intangible fixed assets
+2002,12,8,Tangible fixed assets
+2002,12,9,Stocks
+2002,12,10,Debtors - amounts falling due within one year
+2002,13,11,Creditors - amounts falling due within one year
+2002,13,13,Share capital
+2002,13,14,Reconciliation of movements in shareholders’ funds
+2002,14,15,Commitments
+2002,14,16,Ultimate parent company
+2003,9,2,Operating profit/(loss)
+2003,9,3,Staff numbers and costs
+2003,9,4,Directors’ remuneration
+2003,10,5,Net interest payable
+2003,10,6,Taxation on profit on ordinary activities
+2003,11,7,Pensions
+2003,12,9,Tangible fixed assets
+2003,12,10,Stocks
+2003,12,11,Debtors amounts falling due within one year
+2003,13,12,Creditors - amounts falling due within one year
+2003,13,14,Provisions for liabilities and charges
+2003,13,15,Share capital
+2003,13,16,Reconciliation of movements in shareholders' funds
+2003,14,17,Commitments
+2003,14,18,Ultimate parent company
+2004,9,1,Turnover
+2004,9,2,Operating profit
+2004,9,4,Directors’ remuneration
+2004,10,5,Net interest payable
+2004,10,6,Taxation on profit on ordinary activities
+2004,11,7,Pensions
+2004,11,8,Intangible fixed assets
+2004,12,8,Intangible fixed assets continued
+2004,12,9,Tangible fixed assets
+2004,12,10,Stocks
+2004,12,11,Debtors
+2004,13,12,Creditors - amounts falling due within one year
+2004,13,14,Provisions for liabilities and charges
+2004,14,16,Reserves
+2004,14,17,Reconciliation of movements in shareholders’ funds
+2004,14,18,Commitments
+2004,14,19,Ultimate parent company
+2005,4,2,Cornwall Street
+2005,10,1,Turnover
+2005,10,2,Operating profit
+2005,10,3,Staff numbers and costs
+2005,10,4,Directors’ remuneration
+2005,11,5,Net interest payable
+2005,11,6,Taxation on profit on ordinary activities
+2005,12,7,Pensions
+2005,13,8,Intangible fixed assets
+2005,13,9,Tangible fixed assets
+2005,14,10,Stocks
+2005,14,11,Debtors
+2005,14,12,Creditors - amounts falling due within one year
+2005,15,14,Provisions for liabilities and charges
+2005,15,15,Share capital
+2005,15,16,Reserves
+2005,15,17,Reconciliation of movements in shareholders’ funds
+2005,16,18,Commitments
+2005,16,19,Ultimate parent company
+2006,7,2,Cornwall Street
+2006,13,1,Accounting policies
+2006,14,1,Accounting policies (continued)
+2006,16,2,Other operating income
+2006,17,3,Other operating expenses
+2006,17,4,Expenses and auditors’ remuneration
+2006,18,5,Staff numbers and costs
+2006,18,6,Directors’ emoluments
+2006,19,7,Finance income and expense
+2006,19,8,Taxation
+2006,20,9,"Property, plant and equipment"
+2006,21,10,Intangible assets
+2006,22,11,Other financial assets
+2006,22,12,Interest bearing loan with related party
+2006,22,13,Deferred tax assets and liabilities
+2006,23,13,Deferred tax assets and liabilities (continued)
+2006,23,14,Stocks
+2006,23,15,Trade and other receivables
+2006,24,16,"Cash, cash equivalents and bank overdrafts"
+2006,24,17,Other interest-bearing loans and borrowings
+2006,24,18,Trade and other payables
+2006,25,19,Employee benefits
+2006,26,19,Employee benefits (continued)
+2006,27,20,Capital and reserves
+2006,28,21,Financial instruments
+2006,29,22,Operating leases
+2006,29,23,Capital commitments
+2006,29,24,Related parties
+2006,30,24,Related parties (continued)
+2006,31,26,Accounting estimates and judgements
+2006,31,27,Explanation of transition to Adopted IFRSs
+2006,32,27,Explanation of transition to Adopted IFRSs (continued)
+2007,7,2,Cornwall Street
+2007,13,1,Accounting policies
+2007,14,1,Accounting policies (continued)
+2007,16,2,Other operating income
+2007,17,3,Other operating expenses
+2007,17,4,Expenses and auditors’ remuneration
+2007,18,5,Staff numbers and costs
+2007,18,6,Directors’ emoluments
+2007,19,7,Finance income and expense
+2007,19,8,Taxation
+2007,20,9,"Property, plant and equipment"
+2007,21,10,Intangible assets
+2007,22,11,Other financial assets
+2007,22,12,Interest bearing loan with related party
+2007,22,13,Deferred tax assets and liabilities
+2007,23,13,Deferred tax assets and liabilities (continued)
+2007,23,14,Stocks
+2007,23,15,Trade and other receivables
+2007,24,16,"Cash, cash equivalents and bank overdrafts"
+2007,24,17,Other interest-bearing loans and borrowings
+2007,24,18,Trade and other payables
+2007,25,19,Pensions
+2007,26,19,Pensions (continued)
+2007,27,20,Capital and reserves
+2007,28,21,Financial instruments
+2007,29,21,Financial instruments (continued)
+2007,29,22,Operating leases
+2007,29,23,Capital commitments
+2007,30,24,Related parttes
+2007,31,26,Accounting estimates and judgements
+2008,7,2,Comweail Street
+2008,13,1,Accounting policies
+2008,14,1,Accounting policies (continued)
+2008,16,2,Other operating income
+2008,17,3,Other operating expenses
+2008,17,4,Expenses and auditors’ remuneration
+2008,18,5,Staff numbers and costs
+2008,18,6,Directors’ emoluments
+2008,19,7,Finance income and expense
+2008,19,8,Taxation
+2008,20,8,Taxation (continued)
+2008,20,9,"Property, plant and equipment"
+2008,21,10,Intangible assets
+2008,22,11,Other financial assets
+2008,22,12,Interest bearing loan with related party
+2008,22,13,Deferred tax assets and liabilities
+2008,23,13,Deferred tax assets and liabilities (continued)
+2008,23,14,Inventories
+2008,23,15,Trade and other receivables
+2008,24,16,"Cash, cash equivalents and bank overdrafts"
+2008,24,17,Other interest-bearing loans and borrowings
+2008,24,18,Trade and other payables
+2008,25,19,Pensions
+2008,26,19,Pensions (continued)
+2008,27,20,Capital and reserves
+2008,28,21,Financial instruments
+2008,29,21,Financial instruments (continued)
+2008,29,22,Operating leases
+2008,29,23,Capital commitments
+2008,30,24,Related parties
+2008,31,24,Related parties (continued)
+2008,31,26,Accounting estimates and judgements
+2009,12,1,Accounting policies
+2009,13,1,Accounting policies (continued)
+2009,14,1,Accounting polictes (continued)
+2009,16,2,Other operating income
+2009,16,3,Other operating expenses
+2009,17,4,Expenses and auditors’ remuneration
+2009,17,5,Staff numbers and costs
+2009,17,6,Directors’ emoluments
+2009,18,6,Directors’ emoluments (continued)
+2009,18,7,Finance income and expense
+2009,18,8,Taxation
+2009,19,8,Taxation (continued)
+2009,20,9,"Property, plant and equipment"
+2009,21,10,Intangible assets
+2009,22,11,Other financial assets
+2009,22,12,Deferred tax assets and liabilties
+2009,22,13,Inventories
+2009,23,14,Trade and other receivables
+2009,23,15,"Cash, cash equivalents and bank overdrafts"
+2009,23,16,Other interest-bearing loans and borrowings
+2009,24,17,Trade and other payables
+2009,24,18,Pensions
+2009,25,18,Pensions (continued)
+2009,26,19,Capital and reserves
+2009,26,20,Financial instruments
+2009,27,20,Financial instruments (continued)
+2009,29,22,Operating leases
+2009,29,23,Capital commitments
+2009,30,24,Related parties
+2009,31,24,Related parties (continued)
+2009,31,26,Subsequent events
+2009,31,27,Accounting estimates and judgements
+2010,13,1,Accounting policies
+2010,14,1,Accounting policies (continued)
+2010,17,2,Other operating income
+2010,17,3,Other operating expenses
+2010,18,4,Expenses and auditors’ remuneration
+2010,18,5,Staff numbers and costs
+2010,18,6,Directors’ emoluments
+2010,19,6,Directors’ emoluments (continued)
+2010,19,7,Finance income and expense
+2010,19,8,Taxation
+2010,20,8,Taxation (continued)
+2010,21,9,"Property, plant and equipment"
+2010,22,10,Intangible assets
+2010,23,11,Other financial assets
+2010,23,12,Deferred tax assets and liabilities
+2010,23,13,Inventories
+2010,24,14,Trade and other receivables
+2010,24,15,"Cash, cash equivalents and bank overdrafts"
+2010,24,16,Other interest-bearing loans and borrowings
+2010,25,17,Trade and other payables
+2010,25,18,Pensions
+2010,26,18,Pensions (continued)
+2010,27,19,Capital and reserves
+2010,27,20,Financial instruments
+2010,28,20,Financial instruments (continued)
+2010,30,21,Capital management
+2010,30,22,Operating leases
+2010,30,23,Capital commitments
+2010,31,24,Related parties
+2010,32,26,Accounting estimates and judgements
+2011,13,1,Accounting policies
+2011,14,1,Accounting policies (continued)
+2011,17,2,Other operating income
+2011,17,3,Other operating expenses
+2011,17,4,Expenses and auditors’ remuneration
+2011,18,5,Staff numbers and costs
+2011,18,6,Directors’ emoluments
+2011,19,7,Finance income and expense
+2011,19,8,Taxation
+2011,20,8,Taxation (continued)
+2011,20,9,"Property, plant and equipment"
+2011,21,10,Intangible assets
+2011,23,11,Other financial assets
+2011,23,12,Deferred tax assets and liabilities
+2011,23,13,Inventories
+2011,24,14,Trade and other receivables
+2011,24,15,"Cash, cash equivalents and bank overdrafts"
+2011,24,16,Trade and other payables
+2011,25,17,Pensions
+2011,26,17,Pensions (continued)
+2011,27,18,Capital and reserves
+2011,27,19,Financial instruments
+2011,28,19,Financial instruments (continued)
+2011,30,20,Capital management
+2011,30,21,Operating leases
+2011,30,22,Capital commitments
+2011,31,23,Related parties
+2011,32,25,Accounting estimates and judgements
+2012,13,1,Accounting policies
+2012,14,1,Accounting policies (continued)
+2012,16,2,Other operating income
+2012,17,3,Other operating expenses
+2012,17,4,Expenses and auditor’s remuneration
+2012,17,5,Staff numbers and costs
+2012,18,5,Staff numbers and costs (continued)
+2012,18,6,Directors’ emoluments
+2012,18,7,Finance income and expense
+2012,19,8,Taxation
+2012,20,9,"Property, plant and equipment"
+2012,21,10,Intangible assets
+2012,22,11,Other financial assets
+2012,22,12,Deferred tax assets and liabilities
+2012,22,13,Inventories
+2012,23,14,Trade and other receivables
+2012,23,15,"Cash, cash equivalents and bank overdrafts"
+2012,23,16,Trade and other payables
+2012,23,17,Pensions
+2012,24,17,Pensions (continued)
+2012,25,18,Capital and reserves
+2012,26,18,Capital and reserves (continued)
+2012,26,19,Financial instruments
+2012,27,19,Financial instruments (continued)
+2012,29,21,Operating leases
+2012,29,22,Capital commitments
+2012,29,23,Related parties
+2012,30,23,Related parties (continued)
+2012,30,25,Accounting estimates and judgements
+2013,14,1,Accounting policies
+2013,15,1,Accounting policies (continued)
+2013,17,2,Other operating income
+2013,17,3,Other operating expenses
+2013,18,4,Expenses and auditor’s remuneration
+2013,18,5,Staff numbers and costs
+2013,18,6,Directors’ emoluments
+2013,19,6,Directors’ emoluments (continued)
+2013,19,7,Finance income and expense
+2013,19,8,Taxation
+2013,20,8,Taxation (continued)
+2013,21,9,"Property, plant and equipment"
+2013,22,10,Intangible assets
+2013,23,11,Deferred tax assets and liabilities
+2013,23,12,Inventories
+2013,23,13,Trade and other receivables
+2013,24,13,Trade and other receivables (continued)
+2013,24,14,"Cash, cash equivalents and bank overdrafts"
+2013,24,15,Trade and other payables
+2013,24,16,Pensions
+2013,25,16,Pensions (continued)
+2013,29,17,Capital and reserves
+2013,29,18,Financial instruments
+2013,30,18,Financial instruments (continued)
+2013,31,19,Capital management
+2013,32,19,Capital management (continued)
+2013,32,20,Operating leases
+2013,32,21,Capital commitments
+2013,33,22,Related parties
+2013,34,24,Accounting estimates and judgements
+2014,1,11,UII
+2014,13,1,Accounting policies
+2014,14,1,Accounting policies (continued)
+2014,16,2,Other operating income
+2014,16,3,Other operating expenses
+2014,17,4,Expenses and auditor’s remuneration
+2014,17,5,Staff numbers and costs
+2014,17,6,Directors’ emoluments
+2014,18,6,Directors’ emoluments (continued)
+2014,18,7,Finance income and expense
+2014,18,8,Taxation
+2014,19,8,Taxation (continued)
+2014,20,9,"Property, plant and equipment"
+2014,21,10,Intangible assets
+2014,22,11,Deferred tax assets and liabilities
+2014,22,12,Inventories
+2014,22,13,Trade and other receivables
+2014,23,13,Trade and other receivables (continued)
+2014,23,14,"Cash, cash equivalents and bank overdrafts"
+2014,23,15,Trade and other payables
+2014,23,16,Pensions
+2014,24,16,Pensions (continued)
+2014,27,17,Capital and reserves
+2014,28,17,Capital and reserves (continued)
+2014,28,18,Financial instruments
+2014,29,18,Financial instruments (continued)
+2014,30,19,Capital management
+2014,31,20,Operating leases
+2014,31,21,Capital commitments
+2014,31,22,Related parties
+2014,32,22,Related parties (continued)
+2014,32,24,Accounting estimates and judgements
+2015,13,1,Accounting policies
+2015,14,1,Accounting policies (continued)
+2015,16,2,Other operating income
+2015,16,3,Other operating expenses
+2015,17,4,Expenses and auditor’s remuneration
+2015,17,5,Staff numbers and costs
+2015,17,6,Directors’ emoluments
+2015,18,6,Directors’ emoluments (continued)
+2015,18,7,Finance income and expense
+2015,18,8,Taxation
+2015,19,8,Taxation (continued)
+2015,20,9,"Property, plant and equipment"
+2015,21,10,Intangible assets
+2015,22,11,Deferred tax assets and liabilities
+2015,22,12,Inventories
+2015,22,13,Trade and other receivables
+2015,23,13,Trade and other receivables (continued)
+2015,23,14,"Cash, cash equivalents and bank overdrafts"
+2015,23,15,Trade and other payables
+2015,23,16,Pensions
+2015,24,16,Pensions (continued)
+2015,28,17,Capital and reserves
+2015,28,18,Financial instruments
+2015,29,18,Financial instruments (continued)
+2015,30,19,Capital management
+2015,31,20,Operating leases
+2015,31,21,Capital commitments
+2015,31,22,Related parties
+2015,32,22,Related parties (continued)
+2015,32,24,Accounting estimates and judgements
+2016,13,1,Accounting policies
+2016,14,1,Accounting policies (continued)
+2016,16,2,Other operating income
+2016,16,3,Other operating expenses
+2016,17,4,Expenses and auditor’s remuneration
+2016,17,5,Staff numbers and costs
+2016,17,6,Directors’ emoluments
+2016,18,6,Directors’ emoluments (continued)
+2016,18,7,Finance income and expense
+2016,18,8,Taxation
+2016,19,8,Taxation (continued)
+2016,20,9,"Property, plant and equipment"
+2016,21,10,Intangible assets
+2016,22,11,Deferred tax assets and liabilities
+2016,22,12,Inventories
+2016,22,13,Trade and other receivables
+2016,23,13,Trade and other receivables (continued)
+2016,23,14,"Cash, cash equivalents and bank overdrafts"
+2016,23,15,Trade and other payables
+2016,23,16,Pensions
+2016,24,16,Pensions (continued)
+2016,28,17,Capital and reserves
+2016,28,18,Financial instruments
+2016,29,18,Financial instruments (continued)
+2016,30,19,Capital management
+2016,31,20,Operating leases
+2016,31,21,Capital commitments
+2016,31,22,Related parties
+2016,32,22,Related parties (continued)
+2016,33,24,Accounting estimates and judgements
+2017,15,1,Accounting policies (continued)
+2017,18,2,Other operating income
+2017,18,3,Other operating expenses
+2017,19,4,Expenses and auditor’s remuneration
+2017,19,5,Staff numbers and costs
+2017,19,6,Directors’ emoluments
+2017,20,6,Directors’ emoluments (continued)
+2017,20,7,Finance income and expense
+2017,20,8,Taxation
+2017,21,8,Taxation (continued)
+2017,22,9,"Property, plant and equipment"
+2017,23,10,Intangible assets
+2017,24,11,Deferred tax liabilities
+2017,25,13,Trade and other receivables
+2017,25,14,Cash and cash equivalents
+2017,25,15,Trade and other payables
+2017,26,16,Pensions
+2017,27,16,Pensions (continued)
+2017,29,17,Capital and reserves
+2017,30,17,Capital and reserves (continued)
+2017,30,18,Financial instruments
+2017,31,18,Financial instruments (continued)
+2017,32,19,Capital management
+2017,33,20,Operating leases
+2017,33,21,Capital commitments
+2017,33,22,Related parties
+2017,34,22,Related parties (continued)
+2017,35,24,Accounting estimates and judgements
+2017,36,24,Accounting estimates and judgements (continued)
+2018,15,1,Accounting policies
+2018,16,1,Accounting policies (continued)
+2018,17,19,Impairment excluding inventories (continued)
+2018,19,3,Other operating expenses
+2018,20,4,Expenses and auditor’s remuneration
+2018,20,5,Staff numbers and costs
+2018,20,6,Directors’ emoluments
+2018,21,6,Directors’ emoluments (continued)
+2018,21,7,Finance income and expense
+2018,21,8,Pensions
+2018,22,8,Pensions (continued)
+2018,22,9,Taxation
+2018,23,10,Inventories
+2018,23,11,Trade and other receivables
+2018,23,12,Cash and cash equivalents
+2018,24,13,"Property, plant and equipment"
+2018,25,14,Intangible assets
+2018,26,15,Capital and reserves
+2018,27,16,Capital management
+2018,27,17,Trade and other payables
+2018,27,18,Deferred tax liabilities
+2018,28,18,Deferred tax liabilities (continued)
+2018,29,19,Financial instruments
+2018,30,19,Financial instruments (continued)
+2018,31,20,Operating leases
+2018,31,21,Capital commitments
+2018,31,22,Related parties
+2018,32,22,Related parties (continued)
+2018,33,24,Standards issued but not yet effective
+2018,34,24,Standards issued but not yet effective (continued)
+2018,34,25,Dividend policy
+2019,23,1,Accounting policies (continued)
+2019,23,15,Revenue
+2019,23,19,"Property, plant and equipment"
+2019,27,2,Revenue
+2019,27,3,Other operating income
+2019,27,4,Operating profit
+2019,28,5,Employee numbers and cost
+2019,28,6,Directors’ emoluments
+2019,28,7,Pensions
+2019,29,7,Pensions (continued)
+2019,29,8,Other operating expenses
+2019,29,9,Finance income and finance expenses
+2019,30,10,Taxation
+2019,31,11,Total tangible and intangible assets
+2019,32,12,Right of use assets and lease liabilities
+2019,33,12,Right of use assets and lease liabilities (continued)
+2019,33,13,Inventories
+2019,33,14,Trade and other receivables
+2019,34,14,Trade and other receivables (continued)
+2019,34,15,Cash and cash equivalents
+2019,34,16,Trade and other payables
+2019,34,17,Deferred tax liabilities
+2019,35,18,Deferred tax liabilities (continued)
+2019,36,19,Capital and reserves
+2019,37,20,Dividends
+2019,37,21,Capital management
+2019,38,22,Financial risks
+2019,39,22,Financial risks (continued)
+2019,40,23,Capital commitments
+2019,40,24,Related parties
+2019,41,24,Related parties (continued)
+2019,42,25,Post balance sheet events
+2020,27,1,Accounting policies (continued)
+2020,28,19,Taxation
+2020,32,2,Revenue
+2020,32,3,Other operating income
+2020,32,4,Operating profit
+2020,33,5,Employee numbers and cost
+2020,33,6,Directors’ emoluments
+2020,34,7,Pensions
+2020,34,8,Other operating expenses
+2020,35,9,Finance income and finance expenses
+2020,36,10,Taxation
+2020,37,11,Total tangible and intangible assets
+2020,38,12,Right of use assets and lease liabilities
+2020,39,12,Right of use assets and lease liabilities (continued)
+2020,39,13,Inventories
+2020,39,14,Trade and other receivables
+2020,40,15,Cash and cash equivalents
+2020,40,16,Trade and other payables
+2020,40,17,Deferred tax liabilities
+2020,41,17,Deferred tax liabilities (continued)
+2020,41,18,Capital and reserves
+2020,42,18,Capital and reserves (continued)
+2020,42,19,Dividends
+2020,43,20,Capital Management
+2020,44,21,Financial risks
+2020,45,21,Financial risks (continued)
+2020,46,22,Capital commitments
+2020,46,23,Related parties
+2020,47,23,Related parties (continued)
+2021,26,26,"See,"
+2021,27,1,Accounting policies (continued)
+2021,32,2,Revenue
+2021,32,3,Other operating income
+2021,33,5,Employee numbers and cost
+2021,33,6,Directors’ emoluments
+2021,34,7,Pensions
+2021,34,8,Other operating expenses
+2021,34,9,Finance income and finance expenses
+2021,35,10,Taxation
+2021,36,11,Total tangible and intangible assets
+2021,37,12,Right of use assets and lease liabilities
+2021,38,12,Right of use assets and lease liabilities (continued)
+2021,38,13,Inventories
+2021,38,14,Trade and other receivables
+2021,39,15,Cash and cash equivalents
+2021,39,16,Trade and other payables
+2021,39,17,Deferred tax liabilities
+2021,40,17,Deferred tax liabilities (continued)
+2021,40,18,Capital and reserves
+2021,41,18,Capital and reserves (continued)
+2021,41,19,Dividends
+2021,42,20,Capital Management
+2021,43,21,Financial risks
+2021,44,21,Financial risks (continued)
+2021,45,22,Capital commitments
+2021,46,23,Related parties
+2021,47,23,Related parties (continued)
+2022,26,14,Going concern
+2022,28,18,Net financing income
+2022,32,2,Revenue
+2022,32,3,Other operating income
+2022,32,4,Operating profit
+2022,33,5,Employee numbers and cost
+2022,33,6,Directors’ emoluments
+2022,34,7,Pensions
+2022,34,8,Other operating expenses
+2022,34,9,Finance income and finance expenses
+2022,35,10,Taxation
+2022,36,11,Total tangible and intangible assets
+2022,37,12,Right of use assets and lease liabilities
+2022,38,12,Right of use assets and lease liabilities (continued)
+2022,38,13,Inventories
+2022,38,14,Trade and other receivables
+2022,39,14,Trade and Other Receivables (continued)
+2022,39,15,Cash and cash equivalents
+2022,39,16,Trade and other payables
+2022,40,17,Deferred tax liabilities
+2022,41,18,Capital and reserves
+2022,42,19,Dividends
+2022,42,20,Capital Management
+2022,43,21,Financial risks
+2022,45,21,Financial risks (continued)
+2022,45,22,Capital and other commitments
+2022,47,23,Related parties (continued)
+2023,34,2,Revenue
+2023,34,3,Other operating income
+2023,34,4,Operating profit
+2023,35,5,Employee numbers and cost
+2023,35,6,Directors’ emoluments
+2023,36,7,Pensions
+2023,36,8,Other operating expenses
+2023,36,9,Finance income and finance expenses
+2023,37,10,Taxation
+2023,38,11,Total tangible and intangible assets
+2023,39,12,Right of use assets and lease liabilities
+2023,40,12,Right of use assets and lease liabilities (continued)
+2023,40,13,Inventories
+2023,40,14,Trade and other receivables
+2023,41,14,Trade and Other Receivables (continued)
+2023,41,15,Cash and cash equivalents
+2023,41,16,Trade and other payables
+2023,42,17,Deferred tax liabilities
+2023,43,18,Capital and reserves
+2023,44,19,Dividends
+2023,44,20,Capital Management and Creditor Payment Policy
+2023,45,21,Financial risks
+2023,46,21,Financial risks (continued)
+2023,47,22,Capital and other commitments
+2023,48,23,Related parties
+2023,49,23,Related parties (continued)
+2024,30,15,Changes in accounting policies
+2024,31,19,Vaxution
+2024,35,2,Revenue
+2024,35,3,Other operating income
+2024,35,4,Operating profit
+2024,36,6,Directors’ emoluments
+2024,37,7,Pensions
+2024,37,8,Other operating expenses
+2024,37,9,Finance income and finance expenses
+2024,38,10,Taxation
+2024,39,11,Total tangible and intangible assets
+2024,40,12,Right of use assets and lease liabilities
+2024,41,13,Inventories
+2024,41,14,Trade and other receivables
+2024,42,15,Cash and cash equivalents
+2024,42,16,Trade and other payables
+2024,43,16,Trade and other payables (continued)
+2024,43,17,Deferred tax liabilities
+2024,44,18,Capital and reserves
+2024,45,19,Dividends
+2024,45,20,Capital Management and Creditor Payment Policy
+2024,46,21,Financial risks
+2024,46,31,December
+2024,48,21,Financial risks (continued)
+2024,48,22,Capital and other commitments
+2024,49,23,Related parties
+2025,31,11,Reporting Entity
+2025,32,15,Changes in accounting policies
+2025,33,18,Net financing income
+2025,33,19,Taxation
+2025,37,2,Revenue
+2025,37,3,Other operating income
+2025,37,4,Operating profit
+2025,38,5,Employee numbers and cost
+2025,38,6,Directors’ emoluments
+2025,39,7,Pensions
+2025,39,8,Other operating expenses
+2025,39,9,Finance income and finance expenses
+2025,40,10,Taxation
+2025,41,1,Total tangible and intangible assets
+2025,42,12,Right of use assets and lease liabilities -
+2025,43,12,Right of use assets and lease liabilities (continued)
+2025,43,13,Inventories
+2025,43,14,Trade and other receivables
+2025,44,14,Trade and other receivables (continued)
+2025,44,15,Cash and cash equivalents
+2025,44,16,Trade and other payables
+2025,45,16,Trade and other payables (continued)
+2025,45,17,Deferred tax liabilities
+2025,46,18,Capital and reserves
+2025,47,19,Dividends paid
+2025,47,20,Capital Management and Creditor Payment Policy
+2025,49,21,Financial risks (continued)
+2025,50,22,Capital and other commitments
+2025,50,23,Contingent Liabilities
+2025,51,24,Related parties
+2025,52,24,Related parties (continued)
+2025,53,26,Events after the reporting date
